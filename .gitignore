@@ -18,3 +18,17 @@ __pycache__/
 *.pyd
 *.py.class
 *.ipynb_checkpoints/
+
+# Environment files (keep secrets out of git)
+.env
+.env.*
+!.env.example
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Python virtual environments and test cache
+.venv/
+venv/
+env/
+.pytest_cache/
